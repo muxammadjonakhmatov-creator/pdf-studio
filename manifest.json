@@ -1,0 +1,9 @@
+{
+  "name": "PDF Studio",
+  "short_name": "PDF Studio",
+  "description": "100+ rasmlardan PDF yaratish va PDF hajmini sifatni saqlagan holda kichraytirish ilovasi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB"
+}
